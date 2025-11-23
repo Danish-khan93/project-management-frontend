@@ -1,0 +1,2 @@
+A task manager is a simple CRUD workflow:
+User → Create Task → Update Task → Track Task → Complete/Delete Task
