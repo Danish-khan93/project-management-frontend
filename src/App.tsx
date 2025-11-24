@@ -1,5 +1,6 @@
 import { createBrowserRouter } from "react-router-dom";
 import { Home, Login, SignUp } from "./pages";
+import Layout from "./pages/Layout";
 
 export const routes = createBrowserRouter([
   {
@@ -12,6 +13,12 @@ export const routes = createBrowserRouter([
   },
   {
     path: "/home",
-    element: <Home />,
+    element: <Layout />,
+    children: [
+      {
+        path: "/home",
+        element: <Home />,
+      },
+    ],
   },
 ]);
